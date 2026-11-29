@@ -214,7 +214,7 @@ server.registerTool(
       "Give search keywords, a city, country, category, or date range, or Ticketmaster event IDs, plus your own free Ticketmaster Discovery API key. Returns one row per event with date, venue, status, and the price range (min, max, currency) when the API has one. Price ranges are face value ranges, not seat or resale prices. Pay per event on Apify: 0.003 USD per event row.",
     annotations: {
       title: "Get Ticketmaster events and price ranges on your own key",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
