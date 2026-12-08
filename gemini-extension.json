@@ -1,0 +1,25 @@
+{
+  "name": "mcp-ticketmaster-event-prices",
+  "version": "1.0.3",
+  "description": "MCP server for Ticketmaster Event Prices. Ticketmaster events with price ranges on your own Discovery API key. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-ticketmaster-event-prices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-ticketmaster-event-prices"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
