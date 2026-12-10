@@ -1,0 +1,47 @@
+{
+  "name": "mamba-ticketmaster-event-prices",
+  "displayName": "Ticketmaster Event Prices",
+  "version": "1.0.3",
+  "description": "MCP server for Ticketmaster Event Prices. Ticketmaster events with price ranges on your own Discovery API key. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ticketmaster-event-prices",
+  "repository": "https://github.com/mambalabsdev/mcp-ticketmaster-event-prices",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ticketmaster",
+    "event prices",
+    "concert tickets",
+    "ticket price range",
+    "discovery api"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/ticketmaster-event-prices",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-ticketmaster-event-prices/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-ticketmaster-event-prices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-ticketmaster-event-prices@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
