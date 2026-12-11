@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Ticketmaster Event Prices actor on Apify. Ticke
 
 Give search keywords, a city, country, category, or date range, or Ticketmaster event IDs, and your own free Ticketmaster Discovery API key. The actor calls the Discovery API on your key and returns one row per event with date, venue, status, and the price range the API gives (min, max, currency). Price ranges are face value ranges, not seat or resale prices, and some events have none.
 
+New on 2026-12-11: every row also carries `days_to_event` and `sale_window_status`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
